@@ -1,0 +1,6 @@
+.DS_Store
+.env
+*.jar
+jar.txt
+__pycache__/
+*.pyc
